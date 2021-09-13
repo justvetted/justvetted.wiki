@@ -1,0 +1,1 @@
+Move the task out to accomplishments once the task is verified
