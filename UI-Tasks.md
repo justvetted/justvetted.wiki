@@ -1,4 +1,4 @@
-justvetted UI tasks
+justvetted task list
 
 
 | Date | task | owner | verified-by | status |
